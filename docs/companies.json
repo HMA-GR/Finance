@@ -1,15 +1,15 @@
 {
-  "verifiedOn": null,
+  "verifiedOn": "2026-12-31",
   "symbols": [
     "NASDAQ:AAPL",
-    "NASDAQ:AMZN",
-    "NASDAQ:AVGO",
-    "NYSE:BRK.B",
     "NASDAQ:GOOGL",
-    "NASDAQ:META",
     "NASDAQ:MSFT",
     "NASDAQ:NVDA",
+    "NASDAQ:AMZN",
+    "NASDAQ:AVGO",
+    "NASDAQ:META",
     "NASDAQ:TSLA",
-    "NASDAQ:WMT"
+    "NYSE:BRK.B",
+    "NYSE:LLY"
   ]
 }

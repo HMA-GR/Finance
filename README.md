@@ -12,6 +12,6 @@ GitHub’da **Settings → Pages → Build and deployment** bölümünde **Deplo
 
 ## Hisse seçimi ve veri güncelliği
 
-- `docs/companies.json` düzenlenebilir bir başlangıç listesi içerir. S&P 500 üyelerini şirket piyasa değerine göre sıralayan bir kaynakla doğruladıktan sonra on şirketin TradingView sembollerini sırasıyla yaz ve `verifiedOn` alanına YYYY-MM-DD biçiminde doğrulama tarihini gir. Birden fazla hisse sınıfı olan şirket için yalnızca bir temsilci sembolü seç. Liste kendiliğinden yeniden sıralanmaz.
+- `docs/companies.json`, S&P 500'ün piyasa değerine göre sıralanmış 10 şirketini içerir. Listeyi güncellemek için [Stock Analysis S&P 500 tablosunu](https://stockanalysis.com/list/sp-500-stocks/) **Market Cap** sütununa göre büyükten küçüğe sırala. Birden fazla hisse sınıfı olan şirket için yalnızca bir temsilci sembolü seç. TradingView sembollerini sırasıyla yaz ve `verifiedOn` alanına YYYY-MM-DD biçiminde kontrol tarihini gir. Liste kendiliğinden yeniden sıralanmaz.
 - TradingView fiyat bileşenleri ziyaretçinin tarayıcısında yüklenir. Site fiyat verisi toplamaz, depolamaz veya yayımlamak için GitHub Actions çalıştırmaz. API anahtarı gerekmez.
 - Veri sağlayıcısının gecikmesi ve piyasa kapanışları fiyatın güncelliğini etkiler. Bileşenler her satır için doğrulanabilir bir fiyat zaman damgası sunmadığından uygulama 15 dakikalık bir üst sınır uygulamaz. Bu sınırın zorunlu olduğu bir sürüm için kullanım izni ve fiyat zaman damgası olan bir veri akışı gerekir.
