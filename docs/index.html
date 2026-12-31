@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="S&P 500 hisseleri, altın, gümüş ve USD, EUR, TRY pariteleri.">
+  <title>Finance | Piyasa Takibi</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="./">Finance<span>.</span></a>
+      <nav aria-label="Piyasalar">
+        <a href="#hisseler">Hisseler</a>
+        <a href="#metaller">Metaller</a>
+        <a href="#doviz">Döviz</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <header class="intro">
+      <h1>Piyasa takibi</h1>
+      <p>ABD hisseleri, altın ve gümüş, USD · EUR · TRY</p>
+    </header>
+    <div class="markets">
+      <section id="hisseler" class="panel equities" aria-labelledby="hisseler-baslik">
+        <div class="panel-header">
+          <div>
+            <h2 id="hisseler-baslik">S&amp;P 500</h2>
+            <p id="stock-selection">10 büyük şirket · Başlangıç listesi</p>
+          </div>
+          <a class="source" href="https://stockanalysis.com/list/sp-500-stocks/">Piyasa değeri sıralaması ↗</a>
+        </div>
+        <div id="stocks" class="feed"></div>
+      </section>
+      <div class="sidebar">
+        <section id="metaller" class="panel" aria-labelledby="metaller-baslik">
+          <div class="panel-header">
+            <div>
+              <h2 id="metaller-baslik">Altın ve gümüş</h2>
+              <p>Spot gösterge · USD / troy ons</p>
+            </div>
+          </div>
+          <div id="metals" class="feed"></div>
+        </section>
+        <section id="doviz" class="panel" aria-labelledby="doviz-baslik">
+          <div class="panel-header">
+            <div>
+              <h2 id="doviz-baslik">Döviz pariteleri</h2>
+              <p>Satır baz, sütun karşıt para birimi</p>
+            </div>
+          </div>
+          <div id="fx" class="feed fx"></div>
+        </section>
+      </div>
+    </div>
+    <footer class="footer">
+      <p>Fiyatlar TradingView üzerinden gösterilir. Gecikme ve işlem saatleri veri kaynağına göre değişir. 15 dakika sınırı doğrulanmadı.</p>
+    </footer>
+    <noscript><p>Fiyat bileşenlerini görmek için JavaScript’i etkinleştir.</p></noscript>
+  </main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# Finance
+
+GitHub Pages için statik piyasa panosu. S&P 500 hisse seçimini, altın ve gümüşün USD/troy ons spot göstergelerini ve USD, EUR, TRY için altı yönlü döviz matrisini gösterir.
+
+## Yerelde çalıştırma
+
+Depo kökünden `python3 -m http.server 3000 --bind 127.0.0.1 --directory docs` çalıştır ve tarayıcıda `http://127.0.0.1:3000/` adresini aç. Fiyat bileşenlerinin yüklenmesi için tarayıcının TradingView’e erişmesi gerekir.
+
+## GitHub Pages yayını
+
+GitHub’da **Settings → Pages → Build and deployment** bölümünde **Deploy from a branch** seç. Kaynak olarak **main** ve **/docs** seçip kaydet. Yayın tamamlandığında GitHub bu bölümde site adresini gösterir. Özel alan adı daha sonra aynı ayarlardan eklenebilir.
+
+## Hisse seçimi ve veri güncelliği
+
+- `docs/companies.json` düzenlenebilir bir başlangıç listesi içerir. S&P 500 üyelerini şirket piyasa değerine göre sıralayan bir kaynakla doğruladıktan sonra on şirketin TradingView sembollerini sırasıyla yaz ve `verifiedOn` alanına YYYY-MM-DD biçiminde doğrulama tarihini gir. Birden fazla hisse sınıfı olan şirket için yalnızca bir temsilci sembolü seç. Liste kendiliğinden yeniden sıralanmaz.
+- TradingView fiyat bileşenleri ziyaretçinin tarayıcısında yüklenir. Site fiyat verisi toplamaz, depolamaz veya yayımlamak için GitHub Actions çalıştırmaz. API anahtarı gerekmez.
+- Veri sağlayıcısının gecikmesi ve piyasa kapanışları fiyatın güncelliğini etkiler. Bileşenler her satır için doğrulanabilir bir fiyat zaman damgası sunmadığından uygulama 15 dakikalık bir üst sınır uygulamaz. Bu sınırın zorunlu olduğu bir sürüm için kullanım izni ve fiyat zaman damgası olan bir veri akışı gerekir.

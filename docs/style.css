@@ -1,0 +1,53 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #0b1017;
+  color: #e9eff6;
+  --muted: #aab8c9;
+  --border: #283547;
+  --accent: #7be2bd;
+}
+
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; }
+body { margin: 0; }
+a { color: var(--accent); text-underline-offset: .25em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.shell { width: min(100% - 2rem, 74rem); margin-inline: auto; }
+.topbar { border-bottom: 1px solid var(--border); }
+.topbar-inner {
+  min-height: 4.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.brand { color: inherit; font-weight: 750; font-size: 1.3rem; letter-spacing: -.045em; text-decoration: none; }
+.brand span { color: var(--accent); }
+nav { display: flex; gap: clamp(.65rem, 3vw, 1.5rem); }
+nav a { color: var(--muted); font-size: .9rem; text-decoration: none; }
+nav a:hover { color: var(--accent); }
+
+.intro { padding: clamp(2.5rem, 7vw, 5rem) 0 2rem; }
+h1 { font-size: clamp(2.3rem, 6vw, 4.1rem); font-weight: 670; letter-spacing: -.065em; line-height: 1; margin: 0; }
+h2 { font-size: 1.15rem; margin: 0; }
+p { line-height: 1.55; }
+.intro p { margin: .9rem 0 0; color: var(--muted); }
+.markets { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+.sidebar { display: grid; gap: 1rem; min-width: 0; }
+.panel { background: #121a25; border: 1px solid var(--border); border-radius: .9rem; overflow: hidden; }
+.panel-header { display: flex; align-items: start; justify-content: space-between; gap: .75rem; padding: 1rem; }
+.panel-header p, .footer { color: var(--muted); font-size: .85rem; }
+.panel-header p { margin: .3rem 0 0; }
+.source { max-width: 11rem; font-size: .8rem; text-align: right; }
+.feed { min-width: 0; }
+.feed .tradingview-widget-container { width: 100%; }
+.feed iframe { display: block; max-width: 100%; border: 0; }
+.widget-credit, .widget-message { margin: 0; padding: .65rem 1rem; color: var(--muted); font-size: .8rem; }
+.widget-message { border-top: 1px solid var(--border); }
+.footer { padding: .9rem 0 2rem; }
+
+@media (max-width: 49rem) {
+  .markets { grid-template-columns: minmax(0, 1fr); }
+}
