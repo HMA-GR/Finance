@@ -1,6 +1,6 @@
 # Finance
 
-GitHub Pages için statik piyasa panosu. S&P 500 hisse seçimini, altın ve gümüşün USD/troy ons spot göstergelerini ve USD, EUR, TRY için altı yönlü döviz matrisini gösterir.
+GitHub Pages için statik piyasa panosu. S&P 500 hisse seçimini, altın ve gümüşün USD/troy ons spot göstergelerini ve USD, EUR, TRY arasındaki altı döviz paritesini gösterir.
 
 ## Yerelde çalıştırma
 

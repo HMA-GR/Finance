@@ -76,10 +76,10 @@ async function loadStocks() {
 marketQuotes("metals", "USD / troy ons", ["OANDA:XAUUSD", "OANDA:XAGUSD"], 205,
   `${tradingView}/markets/commodities/`);
 
-mountWidget("fx", "forex-cross-rates", {
-  currencies: "USD,EUR,TRY",
-  height: 285,
-  isTransparent: true,
-}, `${tradingView}/markets/currencies/cross-rates/`);
+marketQuotes("fx", "USD, EUR, TRY", [
+  "FX_IDC:USDEUR", "FX_IDC:EURUSD",
+  "FX_IDC:USDTRY", "FX_IDC:TRYUSD",
+  "FX_IDC:EURTRY", "FX_IDC:TRYEUR",
+], 370, `${tradingView}/markets/currencies/cross-rates/`);
 
 loadStocks();
