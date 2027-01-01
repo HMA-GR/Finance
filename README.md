@@ -18,4 +18,4 @@ GitHub’da **Settings → Pages → Build and deployment** bölümünde **Deplo
 
 ## Fiyat grafikleri
 
-Tablodaki sembol, Finance içindeki grafik sayfasını açar. Grafik için 1 dakika, 1 saat, günlük, haftalık ve aylık mum seçilebilir. Açılış, en yüksek, en düşük, kapanış ve değişim bilgisi seçili mum için grafiğin üstünde görünür. Mumun başlangıç zamanını Türkiye saatiyle görmek için imleci mumun üzerine getir. Mum zamanı, son kotasyonun kaynak zamanından farklıdır.
+Tablonun üstündeki sembol bağlantısı, Finance içindeki grafik sayfasını açar. Grafik için 1 dakika, 1 saat, günlük, haftalık ve aylık mum seçilebilir. Açılış, en yüksek, en düşük, kapanış ve değişim bilgisi seçili mum için grafiğin üstünde görünür. Mumun başlangıç zamanını Türkiye saatiyle görmek için imleci mumun üzerine getir. Mum zamanı, son kotasyonun kaynak zamanından farklıdır.

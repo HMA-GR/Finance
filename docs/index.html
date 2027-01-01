@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="dark">
   <meta name="description" content="S&P 500 hisseleri, altın, gümüş ve USD, EUR, TRY pariteleri.">
   <title>Finance | Piyasa Takibi</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.js"></script>
+  <link rel="stylesheet" href="./style.css?v=2">
+  <script type="module" src="./app.js?v=2"></script>
 </head>
 <body>
   <header class="topbar">
@@ -23,7 +23,7 @@
   <main class="shell">
     <header class="intro">
       <h1>Piyasa takibi</h1>
-      <p>Grafik ve fiyat değişimini açmak için tablodaki varlık adına tıkla.</p>
+      <p>Grafik ve fiyat değişimini açmak için tablonun üstündeki sembolü seç.</p>
     </header>
     <div class="markets">
       <section id="hisseler" class="panel equities" aria-labelledby="hisseler-baslik">
@@ -34,6 +34,7 @@
           </div>
           <a class="source" href="https://stockanalysis.com/list/sp-500-stocks/">Piyasa değeri sıralaması ↗</a>
         </div>
+        <ul id="stocks-chart-links" class="chart-links" aria-label="Hisse grafikleri" hidden></ul>
         <div id="stocks" class="feed"></div>
       </section>
       <div class="sidebar">
@@ -44,6 +45,7 @@
               <p>Spot gösterge · USD / troy ons</p>
             </div>
           </div>
+          <ul id="metals-chart-links" class="chart-links" aria-label="Metal grafikleri" hidden></ul>
           <div id="metals" class="feed"></div>
         </section>
         <section id="doviz" class="panel" aria-labelledby="doviz-baslik">
@@ -53,6 +55,7 @@
               <p>USD, EUR ve TRY · Her iki yönde</p>
             </div>
           </div>
+          <ul id="fx-chart-links" class="chart-links" aria-label="Döviz grafikleri" hidden></ul>
           <div id="fx" class="feed fx"></div>
         </section>
       </div>
