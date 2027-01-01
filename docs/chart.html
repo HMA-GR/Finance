@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Mum grafiği, fiyat değişimi ve işlem zamanları.">
+  <title>Finance | Mum grafiği</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./chart.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="./">Finance<span>.</span></a>
+      <nav aria-label="Piyasalar"><a href="./">Piyasa takibine dön</a></nav>
+    </div>
+  </header>
+  <main class="shell">
+    <header class="intro">
+      <h1 id="chart-title">Mum grafiği</h1>
+    </header>
+    <section class="panel" aria-labelledby="chart-title">
+      <div class="chart-controls">
+        <label class="asset-picker" for="asset">Varlık
+          <select id="asset" disabled></select>
+        </label>
+        <div class="interval-picker" role="group" aria-label="Mum aralığı">
+          <button type="button" data-interval="1" aria-pressed="false">1 dk</button>
+          <button type="button" data-interval="60" aria-pressed="false">1 saat</button>
+          <button type="button" data-interval="D" aria-pressed="true">Günlük</button>
+          <button type="button" data-interval="W" aria-pressed="false">Haftalık</button>
+          <button type="button" data-interval="M" aria-pressed="false">Aylık</button>
+        </div>
+      </div>
+      <div id="chart" class="feed"></div>
+      <p class="chart-note">Grafikte saat dilimi Türkiye saati (UTC+3). Bir mumun üzerine geldiğinde grafikte mumun başlangıç zamanını ve fiyat değişimini görebilirsin. Son kotasyonun kaynak zaman damgası ve 15 dakika sınırı doğrulanamadı.</p>
+    </section>
+    <noscript><p>Grafiği görmek için JavaScript’i etkinleştir.</p></noscript>
+  </main>
+</body>
+</html>
